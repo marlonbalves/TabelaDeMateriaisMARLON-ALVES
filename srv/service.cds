@@ -10,6 +10,5 @@ service MaterialService @(path: '/material') {
     action createMaterial(NumMat : Integer, Nome : String, Descr : String) returns {
         success : Boolean;
         message : String;
-        material : Material;
     };
 }
